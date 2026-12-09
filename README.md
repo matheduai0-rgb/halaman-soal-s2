@@ -15,6 +15,10 @@ dengan rumus matematika, terbuka pada jadwal tertentu, dan menghasilkan
 
 Setiap ujian punya Google Form sendiri (lihat `soal/kuis.json`). Peserta mengerjakan semua soal kedua bidang.
 
+**Petunjuk teknis untuk peserta** ada di halaman `#/petunjuk` (bagikan tautan
+`https://matheduai0-rgb.github.io/halaman-soal-s2/#/petunjuk`). Isinya di `src/petunjuk.ts`;
+jadwal dan tautan form di halaman itu dibaca otomatis dari data ujian.
+
 ## Alur ujian
 
 | Jenis soal | Peserta mengerjakan di | Yang diunggah ke Google Form |

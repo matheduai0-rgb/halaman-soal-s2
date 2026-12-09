@@ -5,6 +5,7 @@ import type { AnswerSheet, Answer, Question, Quiz, QuizMeta } from "./types.ts";
 import { grade } from "./grade.ts";
 import { decryptJSON } from "./crypto.ts";
 import { LETTERS, optionOrder } from "./shuffle.ts";
+import { petunjukHTML } from "./petunjuk.ts";
 
 const app = document.getElementById("app")!;
 
@@ -95,6 +96,7 @@ async function showHome() {
   const label: Record<Phase, string> = { belum: "belum dibuka", buka: "sedang dibuka", tutup: "sudah ditutup" };
   app.replaceChildren(
     ...(list.some((q) => q.pratinjau) ? [h("p", { className: "pratinjau" }, "MODE PRATINJAU LOKAL — jadwal digeser, sandi: pratinjau")] : []),
+    h("div", { className: "instructions" }, "Baca ", h("a", { href: "#/petunjuk" }, h("b", {}, "Petunjuk Teknis Ujian")), " sebelum ujian dimulai."),
     h("h1", {}, "Daftar Ujian"),
     h(
       "ul",
@@ -307,6 +309,8 @@ async function showQuiz(id: string) {
     h("li", {}, "Unggah file PDF ke ", quiz.formUrl ? h("a", { href: quiz.formUrl, target: "_blank", rel: "noopener" }, "Google Form") : "Google Form", " sebelum batas waktu."),
   );
 
+  steps.append(h("li", {}, "Petunjuk lengkap: ", h("a", { href: "#/petunjuk" }, "Petunjuk Teknis Ujian"), "."));
+
   const body = h("div");
   let lastCat = "";
   questions.forEach((q, i) => {
@@ -393,12 +397,19 @@ async function showQuiz(id: string) {
   );
 }
 
+// ---------- petunjuk teknis ----------
+async function showPetunjuk() {
+  const list = await getJSON<QuizMeta[]>("data/index.json");
+  app.innerHTML = petunjukHTML(list);
+}
+
 // ---------- router ----------
 async function route() {
   clearInterval(ticker);
   const m = location.hash.match(/^#\/kuis\/([\w-]+)/);
   try {
     if (m) await showQuiz(m[1]);
+    else if (location.hash.startsWith("#/petunjuk")) await showPetunjuk();
     else await showHome();
     window.scrollTo(0, 0);
   } catch (e) {

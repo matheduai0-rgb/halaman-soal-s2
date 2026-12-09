@@ -1,0 +1,8 @@
+node_modules/
+dist/
+hasil-*.csv
+pratinjau/
+
+# Soal asli (XML) TIDAK di-commit: yang dipublikasikan hanya public/data/
+# (terenkripsi jika "sandi": true). Simpan soal/ di tempat aman.
+soal/*.xml

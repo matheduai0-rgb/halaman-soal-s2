@@ -1,0 +1,51 @@
+[
+  {
+    "id": "tes-kemampuan-dasar",
+    "title": "Tes Kemampuan Dasar — Seleksi S2 Matematika Desember 2026",
+    "mode": "ujian",
+    "essayMode": "kertas",
+    "opensAt": "2026-12-10T09:00:00+07:00",
+    "closesAt": "2026-12-10T10:00:00+07:00",
+    "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLScOzVddTDzC5X0PrTTYi0lAp0DGPVkBAcvwGb1wpZwMOBrT9w/viewform",
+    "count": 25
+  },
+  {
+    "id": "aljabar-linear",
+    "title": "Tes Bidang Aljabar Linear — Seleksi S2 Matematika Desember 2026",
+    "mode": "ujian",
+    "essayMode": "kertas",
+    "opensAt": "2026-12-10T10:00:00+07:00",
+    "closesAt": "2026-12-10T11:00:00+07:00",
+    "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSciqpQ1ZMvkmOaSBMDz9JzDNeBg4Bnw9oMYPEw-BSqHjQfuEw/viewform",
+    "petunjuk": [
+      "Kerjakan semua soal."
+    ],
+    "count": 3
+  },
+  {
+    "id": "analisis-real",
+    "title": "Tes Bidang Analisis Real — Seleksi S2 Matematika Desember 2026",
+    "mode": "ujian",
+    "essayMode": "kertas",
+    "opensAt": "2026-12-10T11:00:00+07:00",
+    "closesAt": "2026-12-10T12:00:00+07:00",
+    "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSe0QeT7L4J2WupCdO2XrBhXkx77AUl9a-kQF1kkNZsBw00Xyg/viewform",
+    "petunjuk": [
+      "Kerjakan semua soal."
+    ],
+    "count": 3
+  },
+  {
+    "id": "gladi",
+    "title": "GLADI — uji coba sistem (bukan ujian)",
+    "mode": "ujian",
+    "essayMode": "kertas",
+    "opensAt": "2026-12-09T16:00:00+07:00",
+    "closesAt": "2026-12-09T23:59:00+07:00",
+    "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLScOzVddTDzC5X0PrTTYi0lAp0DGPVkBAcvwGb1wpZwMOBrT9w/viewform",
+    "petunjuk": [
+      "Ini hanya gladi untuk menguji sistem; nilainya tidak dihitung."
+    ],
+    "count": 4
+  }
+]

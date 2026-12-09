@@ -11,6 +11,7 @@ dengan rumus matematika, terbuka pada jadwal tertentu, dan menghasilkan
 | `tes-kemampuan-dasar` | Tes Kemampuan Dasar | 09.00–10.00 | `tkd-kalkulus.xml`, `tkd-logika.xml`, `tkd-statistika.xml` |
 | `aljabar-linear` | Tes Bidang Aljabar Linear | 10.00–11.00 | `aljabar-linear.xml` (3 esai) |
 | `analisis-real` | Tes Bidang Analisis Real | 11.00–12.00 | `analisis-real.xml` (3 esai) |
+| `gladi` | GLADI (uji coba, bukan ujian) | 9 Des 16.00–23.59 | `gladi.xml` (4 soal contoh) |
 
 Setiap ujian punya Google Form sendiri (lihat `soal/kuis.json`). Peserta mengerjakan semua soal kedua bidang.
 
@@ -66,7 +67,7 @@ tidak sengaja: jalankan `npm run soal` dengan sandi asli sebelum commit.
 
 ```bash
 npm install
-SANDI_TES_KEMAMPUAN_DASAR='sandi-1' SANDI_ALJABAR_LINEAR='sandi-2' SANDI_ANALISIS_REAL='sandi-3' npm run soal
+SANDI_TES_KEMAMPUAN_DASAR='sandi-1' SANDI_ALJABAR_LINEAR='sandi-2' SANDI_ANALISIS_REAL='sandi-3' SANDI_GLADI='sandi-4' npm run soal
 npm run dev          # coba di http://localhost:5173
 git add public/data && git commit -m "Soal ujian" && git push
 ```
@@ -83,12 +84,20 @@ Situs: `https://<username>.github.io/<nama-repo>/`.
 ## Memeriksa situs setelah terbit
 
 ```bash
-SANDI_TES_KEMAMPUAN_DASAR='…' SANDI_ALJABAR_LINEAR='…' SANDI_ANALISIS_REAL='…' npm run cek -- https://matheduai0-rgb.github.io/halaman-soal-s2/
+SANDI_TES_KEMAMPUAN_DASAR='…' SANDI_ALJABAR_LINEAR='…' SANDI_ANALISIS_REAL='…' SANDI_GLADI='…' npm run cek -- https://matheduai0-rgb.github.io/halaman-soal-s2/
 ```
 
 Skrip ini membandingkan situs yang terbit dengan soal di komputer Anda: jadwal, tautan form,
 enkripsi, kecocokan sandi, isi soal (harus sama persis dengan `soal/*.xml`), kunci jawaban
 tidak ikut terbit, dan gambar. Semua harus ✓ sebelum tautan dibagikan ke peserta.
+
+## Gladi (uji coba di situs asli)
+
+Ujian `gladi` (4 soal contoh: pilihan ganda, isian angka, pencocokan, esai; `soal/gladi.xml`)
+terbuka 9 Des 2026 16.00–23.59 WIB dengan sandi `SANDI_GLADI`, unggahan ke form TKD.
+Alurnya: buka situs → sandi → kerjakan → unduh PDF → unggah ke form →
+`npm run nilai -- gladi <folder>`. Setelah selesai: hapus entri `gladi` dari `soal/kuis.json`,
+jalankan `npm run soal` lagi, commit, dan hapus respons uji di Google Form.
 
 ## Menyiapkan Google Form
 

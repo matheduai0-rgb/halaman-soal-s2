@@ -40,5 +40,19 @@
       "Kerjakan semua soal."
     ],
     "sandi": true
+  },
+  {
+    "id": "gladi",
+    "title": "GLADI — uji coba sistem (bukan ujian)",
+    "file": "gladi.xml",
+    "mode": "ujian",
+    "opensAt": "2026-12-09T16:00:00+07:00",
+    "closesAt": "2026-12-09T23:59:00+07:00",
+    "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLScOzVddTDzC5X0PrTTYi0lAp0DGPVkBAcvwGb1wpZwMOBrT9w/viewform",
+    "essayMode": "kertas",
+    "petunjuk": [
+      "Ini hanya gladi untuk menguji sistem; nilainya tidak dihitung."
+    ],
+    "sandi": true
   }
 ]

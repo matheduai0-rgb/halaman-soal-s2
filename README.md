@@ -4,14 +4,17 @@ Situs statis (TypeScript + Vite + KaTeX) yang menampilkan soal dari **ekspor XML
 dengan rumus matematika, terbuka pada jadwal tertentu, dan menghasilkan
 **lembar jawaban PDF** untuk diunggah peserta ke Google Form.
 
-## Jadwal Seleksi S2 — 10 Desember 2026 (WIB)
+## Jadwal Seleksi S2 — 11 Desember 2026 (WIB)
 
 | id | Ujian | Waktu | Soal |
 |---|---|---|---|
-| `tes-kemampuan-dasar` | Tes Kemampuan Dasar | 09.00–10.00 | `tkd-kalkulus.xml`, `tkd-logika.xml`, `tkd-statistika.xml` |
-| `aljabar-linear` | Tes Bidang Aljabar Linear | 10.00–11.00 | `aljabar-linear.xml` (3 esai) |
-| `analisis-real` | Tes Bidang Analisis Real | 11.00–12.00 | `analisis-real.xml` (3 esai) |
-| `gladi` | GLADI (uji coba, bukan ujian) | 9 Des 16.00–23.59 | `gladi.xml` (4 soal contoh) |
+| `tes-kemampuan-dasar` | Tes Kemampuan Dasar | 08.00–09.00 | `tkd-kalkulus.xml`, `tkd-logika.xml`, `tkd-statistika.xml` |
+| `aljabar-linear` | Tes Bidang Aljabar Linear | 09.00–10.00 | `aljabar-linear.xml` (3 esai) |
+| `analisis-real` | Tes Bidang Analisis Real | 10.00–11.00 | `analisis-real.xml` (3 esai) |
+| `gladi` | GLADI (uji coba, bukan ujian) | 10 Des 14.00–23.59 | `gladi.xml` (4 soal contoh) |
+
+Ujian ini mengulang ujian 10 Des (soal dan Google Form sama); konfigurasi 10 Des
+dicadangkan di `soal/kuis-2026-12-10.json` untuk menilai unggahan hari itu.
 
 Setiap ujian punya Google Form sendiri (lihat `soal/kuis.json`). Peserta mengerjakan semua soal kedua bidang.
 
@@ -98,7 +101,7 @@ tidak ikut terbit, dan gambar. Semua harus ✓ sebelum tautan dibagikan ke peser
 ## Gladi (uji coba di situs asli)
 
 Ujian `gladi` (4 soal contoh: pilihan ganda, isian angka, pencocokan, esai; `soal/gladi.xml`)
-terbuka 9 Des 2026 16.00–23.59 WIB dengan sandi `SANDI_GLADI`, unggahan ke form TKD.
+terbuka 10 Des 2026 14.00–23.59 WIB dengan sandi `SANDI_GLADI`, unggahan ke form TKD.
 Alurnya: buka situs → sandi → kerjakan → unduh PDF → unggah ke form →
 `npm run nilai -- gladi <folder>`. Setelah selesai: hapus entri `gladi` dari `soal/kuis.json`,
 jalankan `npm run soal` lagi, commit, dan hapus respons uji di Google Form.
